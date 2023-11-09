@@ -143,6 +143,20 @@ Structure `struct`
 
 - can also name it in the first line `struct myDataStruct {` and then make instances of the struct, treating it like a data type
 
+References:
+`string food = "Pizza";`
+`string &meal = food;`
+- because of the reference, both will return "Pizza"
+- the & operator can also be used to get the memory address of a variable (where it's stored)
+
+Pointer
+`string* ptr = &food;    // A pointer variable, with the name ptr, that stores the address of food`
+- pointers hold the variable's memory address
+- can output the value of the variable by writing `*ptr` : acts as a dereference operator
+
+Functions!
+
+
 
 
 
