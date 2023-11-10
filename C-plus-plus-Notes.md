@@ -154,7 +154,55 @@ Pointer
 - pointers hold the variable's memory address
 - can output the value of the variable by writing `*ptr` : acts as a dereference operator
 
-Functions!
+Functions are same as Java
+
+Classes:
+- `class MyClass {       // The class`
+  `public:             // Access specifier`
+    `int myNum;        // Attribute (int variable)`
+    `string myString;  // Attribute (string variable)`
+`};`
+- has an access specifier
+- end class def with semicolon
+- To inherit from a class, use the : symbol. `class Car: public Vehicle`
+- protected access specifier is similar to private, but it can also be accessed in the inherited class
+
+Files
+- ofstream -- Creates and writes to files
+- ifstream -- Reads from files
+- fstream -- A combination of ofstream and ifstream: creates, reads, and writes to files
+- include `#include <iostream>` and `#include <fstream>` to use fstream file library
+
+Create and Write to File
+
+`int main() {`
+  `// Create and open a text file`
+  `ofstream MyFile("filename.txt");`
+
+  `// Write to the file`
+  `MyFile << "Files can be tricky, but it is fun enough!";`
+
+  `// Close the file`
+  `MyFile.close();`
+`}`
+
+Read File
+
+`// Read from the text file`
+`ifstream MyReadFile("filename.txt");`
+
+`// Use a while loop together with the getline() function to read the file line by line`
+`while (getline (MyReadFile, myText)) {`
+  `// Output the text from the file`
+  `cout << myText;`
+`}`
+
+`// Close the file`
+`MyReadFile.close();`
+
+
+
+
 
 
 
