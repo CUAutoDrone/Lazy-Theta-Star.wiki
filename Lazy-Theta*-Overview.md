@@ -10,6 +10,8 @@ Theta* permits the parent of a vertex to be any vertex, in contrast to A*, which
 
 - For the inclusion of any-angle paths, Theta* introduces Path 2. This path takes into account the journey from s-start to the parent of s and from the parent of s to s′ in a straight line. Path 2 is considered only if there is line-of-sight between s′ and the parent of s, as it is guaranteed to be no longer than Path 1, adhering to the triangle inequality. If line-of-sight exists, Theta* updates the g-value and parent of s′ based on Path 2; otherwise, it resorts to updating them using Path 1. The update occurs if the considered path proves to be shorter than the shortest path from s-start to s′ found thus far.
 
+[Video showing demonstration of Theta*](https://youtu.be/mAaYVTedqPQ?si=A4jCDQhfdr2oN5C1)
+
 
 
 
